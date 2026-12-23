@@ -1,6 +1,6 @@
 # New York Finance Jobs
 
-**735 open roles at 176 employers** · updated December 22, 2026
+**735 open roles at 176 employers** · updated December 23, 2026
 
 Every open finance role in New York City: investment banking, sales and trading, hedge funds, private equity and credit, asset management, equity research and real estate finance.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Goldman Sachs (46), Citigroup (40), JPMorgan Chase (24), Point72 (22), Barclays (17), Morgan Stanley (17), PJT Partners (16), Guggenheim Securities (16)
 
-**80 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs).
+**71 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs).
 
@@ -110,15 +110,15 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Investment Banking Vice President, Consumer Health | New York | 6+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
 | *Members only* | Underwriting & Portfolio Management, Commercail Real Estate | New York | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
 | *Members only* | US Capital Markets | New York | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
-| *Members only* | Associate, Equity Analyst - Growth Investing | New York | 1+ yr | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
-| *Members only* | Analyst, Alternatives Manager Research | New York | None required | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
-| *Members only* | Associate, Private Equity Buyout | New York | 2+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
-| *Members only* | Summer Analyst, Investment Venture Strategy | New York | Intern | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
-| *Members only* | Senior Associate, Mission-Aligned Investments | New York | 4+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
-| *Members only* | Associate/Senior Associate, Business Development | New York | 2+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
-| *Members only* | 2028 Summer Analyst - Park Hill Real Estate | New York | 2028 Summer Intern | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
-| *Members only* | 2028 Summer Analyst - Restructuring & Special Situations | New York | 2028 Summer Intern | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
-| *Members only* | Associate, Healthcare Private Equity | New York | 2+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
+| Bessemer Trust (via Growth Equity Interview Guide) | Associate, Equity Analyst - Growth Investing | New York | 1+ yr | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/bessemer-trust-via-growth-equity-intervi-associate-equity-analyst-growth-investing-69f60d8?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
+| Wilshire (via Growth Equity Interview Guide) | Analyst, Alternatives Manager Research | New York | None required | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/wilshire-via-growth-equity-interview-gui-analyst-alternatives-manager-research-7b952aa?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
+| Riverstone Earth (via Growth Equity Interview Guide) | Associate, Private Equity Buyout | New York | 2+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/riverstone-earth-via-growth-equity-inter-associate-private-equity-buyout-2c95e52?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
+| Advantage Capital (via Growth Equity Interview Guide) | Summer Analyst, Investment Venture Strategy | New York | Intern | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/advantage-capital-via-growth-equity-inte-summer-analyst-investment-venture-strategy-b521314?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
+| Arnold Ventures (via Growth Equity Interview Guide) | Senior Associate, Mission-Aligned Investments | New York | 4+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/arnold-ventures-via-growth-equity-interv-senior-associate-mission-aligned-investments-8588047?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
+| Access Holdings (via Growth Equity Interview Guide) | Associate/Senior Associate, Business Development | New York | 2+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/access-holdings-via-growth-equity-interv-associate-senior-associate-business-development-bf4ea4a?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
+| [PJT Partners](https://www.bellavego.com/firms/pjt-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) | 2028 Summer Analyst - Park Hill Real Estate | New York | 2028 Summer Intern | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-park-hill-real-estate-8d7975c?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
+| [PJT Partners](https://www.bellavego.com/firms/pjt-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) | 2028 Summer Analyst - Restructuring & Special Situations | New York | 2028 Summer Intern | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-restructuring-special-situations-101d0d8?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
+| Kain Capital (via Growth Equity Interview Guide) | Associate, Healthcare Private Equity | New York | 2+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/kain-capital-via-growth-equity-interview-associate-healthcare-private-equity-5fa9571?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
 | [Prospect Capital](https://www.bellavego.com/firms/prospect-capital?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) | Asset Management Senior Associate | New York | 3+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/prospect-capital-asset-management-senior-associate-8db1b49?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
 | Middle-Market Private Equity Firm (via Charles Aris) | Vice President, Portfolio Operations | New York | 5+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/middle-market-private-equity-firm-via-ch-vice-president-portfolio-operations-d038367?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
 | Mega-Cap Private Equity Firm (via Charles Aris) | Associate | New York Or Menlo Park | 2+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/mega-cap-private-equity-firm-via-charles-associate-4356fa5?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
