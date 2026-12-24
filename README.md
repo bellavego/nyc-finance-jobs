@@ -39,7 +39,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | BXMA - Multi-Strategy Investing - Structured Capital | New York | 7+ yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=hedge-funds&utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
+| *Members only* | Multi-Strategy Investing - Structured Capital | New York | 7+ yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=hedge-funds&utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
 | *Members only* | Investment Banking Healthcare Life Sciences Associate | New York | 3+ yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=investment-banking&utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
 | *Members only* | Summer Analyst (Undergraduate) | New York | Intern | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=private-credit&utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
 | *Members only* | Summer Analyst MBA | New York | Intern | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=private-credit&utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs) |
