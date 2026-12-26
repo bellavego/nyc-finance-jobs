@@ -10,7 +10,7 @@ Finance roles in New York City: investment banking, sales and trading, hedge fun
 
 **756 open postings from 194 employers on our board** (750 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.search)
 
-**Employers with the most open roles:** Goldman Sachs (39), Citigroup (38), JPMorgan Chase (23), Point72 (22), Barclays (19), BMO Capital Markets (17). 408 postings state pay and 38 state a closing date.
+**Employers with the most open roles:** Goldman Sachs (39), Citigroup (38), JPMorgan Chase (23), Point72 (22), Barclays (19), BMO Capital Markets (17). 409 postings state pay and 38 state a closing date.
 
 Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (3)](#new-in-the-last-3-days-3)
 
