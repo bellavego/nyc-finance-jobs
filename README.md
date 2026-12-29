@@ -2,9 +2,9 @@
 
 Finance roles in New York City: investment banking, sales and trading, hedge funds, private equity and credit, asset management, equity research and real estate finance.
 
-**762 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-search).
+**763 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-search).
 
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (121)](#first-jobs-0-2-years-121) · [Internships and summer programs (221)](#internships-and-summer-programs-221) · [2-5 years (333)](#2-5-years-333) · [6+ years and senior titles (87)](#6-years-and-senior-titles-87) · [New in the last 3 days (7)](#new-in-the-last-3-days-7)
+Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (121)](#first-jobs-0-2-years-121) · [Internships and summer programs (221)](#internships-and-summer-programs-221) · [2-5 years (333)](#2-5-years-333) · [6+ years and senior titles (88)](#6-years-and-senior-titles-88) · [New in the last 3 days (6)](#new-in-the-last-3-days-6)
 
 **Closing in the next 7 days (23 jobs)**
 
@@ -28,13 +28,13 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (12
 - [Equity Research Analyst Summer Internship Program 2027 New York](https://www.bellavego.com/jobs/barclays-equity-research-analyst-summer-internship-program-2027-new-york-ba176f8?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-free) · Barclays · New York, NY · posted Dec 23
 - [Real Estate Intern, Acquisitions (NY-based, London Track) - Summer 2028](https://www.bellavego.com/jobs/sculptor-real-estate-intern-acquisitions-ny-based-london-track-summer-2028-8e44690?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-free) · Sculptor · New York, NY +1 · posted Dec 22
 
-**Members can open 7 newer jobs now** (first jobs, 0-2 years: 2; internships and summer programs: 2; 6+ years and senior titles: 3), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-7). 7-day trial, card needed, then $17 a month.
+**Members can open 6 newer jobs now** (first jobs, 0-2 years: 2; internships and summer programs: 2; 6+ years and senior titles: 2), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-6). 7-day trial, card needed, then $17 a month.
 
 **Closest lists:** [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
 **776 open postings from 206 employers on our board** (769 different jobs; some are posted once per office).
 
-**Employers with the most open roles:** Goldman Sachs (39), Citigroup (38), JPMorgan Chase (23), Point72 (22), Barclays (19), BMO Capital Markets (18). 424 postings state pay and 39 state a closing date.
+**Employers with the most open roles:** Goldman Sachs (39), Citigroup (38), JPMorgan Chase (23), Point72 (22), Barclays (19), BMO Capital Markets (18). 425 postings state pay and 39 state a closing date.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/nyc-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
 
@@ -470,11 +470,11 @@ Dates are the ones employers state in their own postings; most state none. Later
 
 …and 275 more on [BellAveGo](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.more).
 
-## 6+ years and senior titles (87)
+## 6+ years and senior titles (88)
 
 [See them on BellAveGo](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.over-cap).
 
-## New in the last 3 days (7)
+## New in the last 3 days (6)
 
 These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -486,7 +486,6 @@ These are the newest roles on our board. The employer shows here on the date giv
 | 2028 Global Investment Banking Summer Analyst Program | New York, NY | Summer 2028 | [Opens Dec 31](https://www.bellavego.com/internships/2028-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=b722869&utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.locked-trial) |
 | Principal, Growth Strategy | New York, NY | 8+ yrs (est.) | [Opens Dec 30](https://www.bellavego.com/finance/experienced/private-equity?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=0c6b3a5&utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.locked-trial) |
 | Multi-Strategy Investing Structured Capital | New York, NY | 7+ yrs | [Opens Dec 30](https://www.bellavego.com/finance/experienced/private-equity?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=088ebdf&utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.locked-trial) |
-| Head of Index Analysis: Fixed Income, Commodities & Private Markets | New York, NY | 10+ yrs | [Opens Dec 29](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=8e320b0&utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.locked-trial) |
 
 ## How to read this list
 
