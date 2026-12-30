@@ -1,5 +1,7 @@
 # New York City Finance Jobs
 
+**[How to Get a Finance Job in NYC](https://www.bellavego.com/answers/how-to-get-a-finance-job-in-nyc?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.answer)** Apply to the openings meant for your graduation year, on the employer's own site, soon after they post.
+
 Finance roles in New York City: investment banking, sales and trading, hedge funds, private equity and credit, asset management, equity research and real estate finance.
 
 **763 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-search).
