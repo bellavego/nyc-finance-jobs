@@ -4,11 +4,9 @@
 
 Finance roles in New York City: investment banking, sales and trading, hedge funds, private equity and credit, asset management, equity research and real estate finance.
 
-**760 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-search).
+**760 jobs free to read in full.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (120)](#first-jobs-0-2-years-120) · [Internships and summer programs (215)](#internships-and-summer-programs-215) · [2-5 years (328)](#2-5-years-328) · [6+ years and senior titles (97)](#6-years-and-senior-titles-97) · [New in the last 3 days (28)](#new-in-the-last-3-days-28)
+**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-account). 28 on this list are that new today: [see the titles](#new-in-the-last-3-days-28).
 
 **Closing in the next 7 days (22 jobs)**
 
@@ -24,6 +22,8 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (12
 - **Jan 5** · [2028 US Advisory Summer Analyst - NY, CHI, FL, LA, SF](https://www.bellavego.com/jobs/perella-weinberg-partners-2028-us-advisory-summer-analyst-ny-chi-fl-la-sf-609f505?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-closing) · Perella Weinberg Partners · New York, NY +4
 - [More closing dates](#more-closing-dates)
 
+Jump to: [First jobs, 0-2 years (120)](#first-jobs-0-2-years-120) · [Internships and summer programs (215)](#internships-and-summer-programs-215) · [2-5 years (328)](#2-5-years-328) · [6+ years and senior titles (97)](#6-years-and-senior-titles-97) · [New in the last 3 days (28)](#new-in-the-last-3-days-28)
+
 **Newest free jobs**
 
 - [2028 Global Investment Banking Sophomore Analyst Program - Latin America…](https://www.bellavego.com/jobs/jpmorgan-chase-2028-global-investment-banking-sophomore-analyst-program-latin-america-fdd7f1f?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-free) · JPMorgan Chase · New York, NY · posted Dec 28
@@ -32,15 +32,13 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (12
 - [Analyst, Investment & Acquisitions (Summer/Fall 2027)](https://www.bellavego.com/jobs/desri-analyst-investment-acquisitions-summer-fall-2027-4a04ea9?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-free) · DESRI · New York, NY · posted Dec 23
 - [Equity Research Analyst Summer Internship Program 2027 New York](https://www.bellavego.com/jobs/barclays-equity-research-analyst-summer-internship-program-2027-new-york-ba176f8?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-free) · Barclays · New York, NY · posted Dec 23
 
-**A free account opens 28 newer jobs now** (first jobs, 0-2 years: 4; internships and summer programs: 14; 2-5 years: 8; 6+ years and senior titles: 2), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-28). Sign in with Google, no card.
-
 **Closest lists:** [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
 **795 open postings from 212 employers on our board** (788 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Citigroup (40), Goldman Sachs (38), JPMorgan Chase (25), Point72 (21), Barclays (19), BMO Capital Markets (18). 477 postings state pay and 38 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/nyc-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/nyc-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -543,4 +541,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/nyc-finance-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/nyc-finance-jobs/issues/new).
