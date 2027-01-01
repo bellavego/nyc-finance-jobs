@@ -2,7 +2,7 @@
 
 Finance roles in New York City: investment banking, sales and trading, hedge funds, private equity and credit, asset management, equity research and real estate finance.
 
-**808 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-search).
+**808 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/new-york?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 32 newest roles here now ([titles](#new-in-the-last-3-days-32)).
 
@@ -28,12 +28,6 @@ Jump to: [First jobs, 0-2 years (127)](#first-jobs-0-2-years-127) · [Internship
 **Closest lists:** [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
 **[How to Get a Finance Job in NYC](https://www.bellavego.com/answers/how-to-get-a-finance-job-in-nyc?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.answer)** Apply to the openings meant for your graduation year, on the employer's own site, soon after they post.
-
-**847 open postings from 223 employers on our board** (840 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Citigroup (40), Goldman Sachs (39), JPMorgan Chase (29), Morgan Stanley (24), Point72 (21), Barclays (19). 507 postings state pay and 31 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/nyc-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -465,11 +459,11 @@ Dates are the ones employers state in their own postings; most state none. Later
 | Harrison Street | [Credit Associate](https://www.bellavego.com/jobs/harrison-street-credit-associate-532567c?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.role) | New York, NY +1 | 2+ yrs | $150K-$170K | Dec 21 | [Apply](https://www.bellavego.com/jobs/harrison-street-credit-associate-532567c?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.apply) |
 | [Evercore](https://www.bellavego.com/firms/evercore?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.firm) | [Experienced Vice President - Diversified Industrials - New York](https://www.bellavego.com/jobs/evercore-experienced-vice-president-diversified-industrials-new-york-f523f96?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.role) | New York, NY | 5+ yrs (est.) | $275K | Dec 21 | [Apply](https://www.bellavego.com/jobs/evercore-experienced-vice-president-diversified-industrials-new-york-f523f96?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.apply) |
 
-…and 295 more on [BellAveGo](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.more).
+…and 295 more on [BellAveGo](https://www.bellavego.com/finance/new-york?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.more).
 
 ## 6+ years and senior titles (113)
 
-[See them on BellAveGo](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.over-cap).
+[See them on BellAveGo](https://www.bellavego.com/finance/new-york?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.over-cap).
 
 ## New in the last 3 days (32)
 
@@ -503,7 +497,15 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Investment Banking Associate | New York, NY | 3+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/investment-banking?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=8a49650&utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.locked-trial) |
 | Fixed Income Solutions Architect, Vice President - Global Markets - Markets & Investment Solutions | New York, NY | 5+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/experienced/sales-trading?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d65793f&utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.locked-trial) |
 
-…and 7 more on [BellAveGo](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.more-new).
+…and 7 more on [BellAveGo](https://www.bellavego.com/finance/new-york?utm_source=github&utm_medium=list&utm_campaign=nyc-finance-jobs&utm_content=nyc-finance-jobs.more-new).
+
+## This list in numbers
+
+**847 open postings from 223 employers on our board** (840 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Citigroup (40), Goldman Sachs (39), JPMorgan Chase (29), Morgan Stanley (24), Point72 (21), Barclays (19). 507 postings state pay and 31 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/nyc-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
